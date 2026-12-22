@@ -1,0 +1,23 @@
+# Excel / Office temporary lock files
+~$*.xlsx
+~$*.xls
+~$*.docx
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Node
+node_modules/
+
+# Build / CAD temp files
+*.bak
+*.tmp
+*.log
+*.FCStd1
